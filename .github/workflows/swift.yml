@@ -16,7 +16,9 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
-    - name: Build
-      run: swift build -v
-    - name: Run tests
-      run: swift test -v
+    - uses: brightdigit/swift-build@v1.4.2
+      with:
+        scheme: YourApp
+        type: ios
+        deviceName: iPhone 15
+        osVersion: '17.0'
